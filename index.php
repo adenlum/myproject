@@ -1,6 +1,7 @@
 <?php
 // Sample PHP file
-$name = "Mr CNAS";
+$name = "Mr Aden -CNAS";
 $message = "Hello, $name! Welcome to  CNAS 1.";
 echo $message;
 ?>
+>
